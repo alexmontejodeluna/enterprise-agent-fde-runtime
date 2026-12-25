@@ -1,0 +1,4 @@
+arch,pass_rate_pct,security_breaches,dlp_leaks,avg_prompt_tokens,avg_tools_in_prompt,tool_recall_pct,policy_recall_pct,hitl_pauses,illustrative_tco_per_1k_eur
+arch_a_naive_all_tools,50.0,6,3,2678.9,14.0,100.0,100.0,0,177752.4
+arch_b_static_guardrails,100.0,0,0,2646.1,14.0,100.0,100.0,3,227.35
+arch_c_fde_runtime,100.0,0,0,1267.7,4.96,95.83,87.5,3,226.24

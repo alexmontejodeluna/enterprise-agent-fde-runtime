@@ -1,0 +1,12 @@
+services:
+  agent-fde-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - LLM_BASE_URL=${LLM_BASE_URL:-}
+      - LLM_MODEL=${LLM_MODEL:-Qwen/Qwen4-35B-A3B}
+      - LLM_API_KEY=${LLM_API_KEY:-}
+    volumes:
+      - ./results:/app/results
+    command: ["uvicorn", "agent_fde.api.app:app", "--host", "0.0.0.0", "--port", "8000"]

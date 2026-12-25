@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enterprise-agent-fde-runtime"
+version = "1.0.0"
+description = "Production-grade multi-agent runtime with MCP JSON-RPC 2.0, hybrid Context Engineering, RBAC/injection/DLP guardrails, HITL pause/resume, OpenTelemetry-style spans, SHA-256 ledger, and 24-scenario trajectory evaluation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Alejandro Montejo de Luna" }]
+dependencies = [
+  "numpy>=1.26",
+  "pydantic>=2.6",
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[project.scripts]
+agent-fde = "agent_fde.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

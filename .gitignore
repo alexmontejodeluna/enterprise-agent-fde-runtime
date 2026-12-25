@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.tmp_pytest/
+*.egg-info/
+dist/
+build/
+results/erp_commerce.sqlite
+results/agent_traces.sqlite
+.env

@@ -1,0 +1,8 @@
+{
+  "customer_id": "CUST-101",
+  "role": "customer",
+  "arch": "arch_c_fde_runtime",
+  "user_message": "Solicito reembolso de 249 euros por mi pedido ORD-9001 con defecto de audio",
+  "demo_trace_id": "trc-ca54620676",
+  "demo_hitl_approval_id": "HITL-4635AEE2"
+}
