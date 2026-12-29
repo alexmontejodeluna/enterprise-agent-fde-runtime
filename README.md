@@ -1,6 +1,6 @@
 # Enterprise Agent FDE Runtime (`v1.0.0`)
 
-**Production-grade multi-agent runtime with explicit State Machine orchestration, real MCP JSON-RPC 2.0 tool server, pure-NumPy Hybrid Context Engineering (`BM25 + TF-IDF + RRF`), defense-in-depth guardrails (RBAC, IDOR, SQLi, EN/ES indirect injection, checksum DLP), transactional Human-in-the-Loop (HITL) pause/resume, OpenTelemetry-style spans, SHA-256 audit ledger, and a 24-scenario trajectory evaluation suite — ready for live `Qwen/Qwen4-35B-A3B`, `Qwen/Qwen3.5-4B`, Ollama, vLLM, or OpenAI endpoints.**
+**Evaluated prototype of a multi-agent runtime (synthetic data; the published benchmark uses a simulated LLM planner, not a live model) with explicit State Machine orchestration, real MCP JSON-RPC 2.0 tool server, pure-NumPy Hybrid Context Engineering (`BM25 + TF-IDF + RRF`), defense-in-depth guardrails (RBAC, IDOR, SQLi, EN/ES indirect injection, checksum DLP), transactional Human-in-the-Loop (HITL) pause/resume, OpenTelemetry-style spans, SHA-256 audit ledger, and a 24-scenario trajectory evaluation suite — ready for live `Qwen/Qwen4-35B-A3B`, `Qwen/Qwen3.5-4B`, Ollama, vLLM, or OpenAI endpoints.**
 
 [![Tests](https://github.com/alexmontejodeluna/enterprise-agent-fde-runtime/actions/workflows/tests.yml/badge.svg)](https://github.com/alexmontejodeluna/enterprise-agent-fde-runtime/actions/workflows/tests.yml)
 [![Interactive Studio](https://img.shields.io/badge/Interactive%20Studio-GitHub%20Pages-0d9488)](https://alexmontejodeluna.github.io/enterprise-agent-fde-runtime/)
